@@ -115,11 +115,65 @@
             top: 50%;
             transform: translateY(-50%);
             cursor: pointer;
+            }
+
+
+            .video-section {
+            width: 100%;
+            margin: 40px auto;
+            }
+
+            .artwork-video {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            background: #000;
+            }
+
+            .video-caption {
+  margin-top: 12px;
+  font-family: Arial, sans-serif;
+  color: #222;
+            }
+
+            .video-caption h2 {
+            font-size: 16px;
+            font-weight: 400;
+            margin: 0 0 5px;
+            }
+
+            .video-caption p {
+            font-size: 13px;
+            margin: 0;
+            color: #777;
+            }
+
+            /* Mobile */
+            @media (max-width: 600px) {
+            .video-section {
+             margin: 20px auto;
+            }
+        }
+        .portrait-video-container {
+        width: 100%;
+        max-width: 500px;
+        aspect-ratio: 9 / 16;
+        margin: 40px auto;
+        background: #000;
+        }
+
+        .portrait-video-container video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        }
         </style>
 
         <script>
         function openModal(img) {
-         document.getElementById("modal").style.display = "block";
+        document.getElementById("modal").style.display = "block";
         document.getElementById("modal-img").src = img.src;
             }
 
@@ -147,11 +201,15 @@
             </div>
         </div>
        <div class="wrapper">
+
+        </section>
+
+            <img class="images" src="images/installtion/cinema.jpg" onclick="openModal(this)">
+            <p> <a href="https://youtu.be/Nzqz_DTQG60" target="_blank">If a Lion Could Speak, Domain Theatre 2026 (LINK TO THE VIDEO)</a></p>
             <img class="images" src="images/installtion/i2.webp" onclick="openModal(this)">
             <p>Horse Girl Window, Darlings Gallery 2023</p>
             <img class="images" src="images/installtion/alternatum-3.JPG" onclick="openModal(this)">
-            <p> <a href="https://youtu.be/-Oh5wI1aRds" target="_blank">Alternatum, Bankstown Arts Center 2026</a></p>
-            
+            <p> <a href="https://youtu.be/-Oh5wI1aRds" target="_blank">Alternatum, Bankstown Arts Center 2026 (LINK TO THE VIDEO)</a></p>
             <img class="images" src="images/installtion/i3.webp" onclick="openModal(this)">
             <p>Those Stubborn and Romantic People, Puzzle Gallery 2024</p>
             <img class="images" src="images/installtion/i4.webp" onclick="openModal(this)">
